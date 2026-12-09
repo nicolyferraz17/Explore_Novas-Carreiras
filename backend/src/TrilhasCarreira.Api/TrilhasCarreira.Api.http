@@ -1,0 +1,19 @@
+### Testes rápidos da API (Visual Studio / VS Code REST Client)
+@api = https://localhost:7180
+
+GET {{api}}/api/areas
+
+###
+GET {{api}}/api/areas/1/trilhas
+
+###
+GET {{api}}/api/trilhas/3
+
+###
+GET {{api}}/api/cargos/13?trilhaId=3
+
+###
+GET {{api}}/api/cargos/busca?termo=lider
+
+###
+GET {{api}}/health

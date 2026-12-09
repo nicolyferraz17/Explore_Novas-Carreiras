@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TrilhasCarreira.Domain/TrilhasCarreira.Domain.csproj" />
+    <Project Path="src/TrilhasCarreira.Application/TrilhasCarreira.Application.csproj" />
+    <Project Path="src/TrilhasCarreira.Infrastructure/TrilhasCarreira.Infrastructure.csproj" />
+    <Project Path="src/TrilhasCarreira.Api/TrilhasCarreira.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TrilhasCarreira.Tests/TrilhasCarreira.Tests.csproj" />
+  </Folder>
+</Solution>

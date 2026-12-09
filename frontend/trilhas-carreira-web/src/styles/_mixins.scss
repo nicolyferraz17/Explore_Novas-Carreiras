@@ -1,0 +1,23 @@
+// Mixins reutilizáveis entre componentes.
+
+@mixin card {
+  background: var(--tc-surface);
+  border: 1px solid var(--tc-border);
+  border-radius: var(--tc-radius-lg);
+}
+
+@mixin foco-visivel {
+  &:focus-visible {
+    outline: 3px solid var(--tc-primary);
+    outline-offset: 2px;
+  }
+}
+
+@mixin etiqueta {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 1px 8px;
+  white-space: nowrap;
+}

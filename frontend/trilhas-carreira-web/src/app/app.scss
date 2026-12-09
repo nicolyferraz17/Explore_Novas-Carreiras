@@ -1,0 +1,18 @@
+.barra {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 12px max(4vw, 14px);
+  background: var(--tc-surface);
+  border-bottom: 1px solid var(--tc-border);
+}
+
+.barra__marca {
+  font-weight: 700;
+  color: var(--tc-primary);
+}
+
+.barra__grupo {
+  font-size: 13px;
+  color: var(--tc-muted);
+}

@@ -1,0 +1,83 @@
+@use 'mixins' as m;
+
+.filtro {
+  @include m.card;
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+.filtro__rotulo {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tc-muted);
+}
+
+.filtro__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  min-height: 40px;
+  padding: 6px 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  background: var(--tc-surface);
+  border: 1px solid var(--tc-border);
+  border-radius: 999px;
+  @include m.foco-visivel;
+
+  b {
+    padding: 1px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--tc-muted);
+    background: light-dark(#f0f2f6, #232c3e);
+    border-radius: 999px;
+  }
+
+  &[aria-pressed='true'] {
+    background: var(--tc-primary);
+    border-color: var(--tc-primary);
+    color: #fff;
+
+    b {
+      background: rgb(255 255 255 / 22%);
+      color: #fff;
+    }
+  }
+}
+
+.filtro__busca {
+  flex: 1 1 220px;
+  max-width: 320px;
+  margin-left: auto;
+
+  input {
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 14px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--tc-ink);
+    background: var(--tc-bg);
+    border: 1px solid var(--tc-border);
+    border-radius: var(--tc-radius-sm);
+    @include m.foco-visivel;
+  }
+}
+
+@media (max-width: 600px) {
+  .filtro__busca {
+    max-width: none;
+    margin-left: 0;
+  }
+}

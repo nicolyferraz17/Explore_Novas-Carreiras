@@ -1,0 +1,86 @@
+<div class="mapa" role="region" aria-label="Mapa de carreira">
+  <div class="mapa__tela" #tela>
+    <svg class="mapa__linhas" #linhas aria-hidden="true"></svg>
+
+    <!-- 1. Mundo Glass (ponto de partida do carrinho) -->
+    <div class="mapa__col">
+      <button appNoMapa chave="r" variante="raiz" titulo="Mundo Glass" subtitulo="Ponto de partida" [rota]="true" (click)="inicio.emit()"></button>
+    </div>
+
+    <!-- 2. Áreas -->
+    <div class="mapa__col" role="group" aria-labelledby="titulo-areas">
+      <p class="mapa__titulo" id="titulo-areas">Áreas</p>
+      @for (a of areas(); track a.id) {
+        <button
+          appNoMapa
+          variante="area"
+          [chave]="'a:' + a.id"
+          [titulo]="a.nome"
+          [subtitulo]="a.quantidadeTrilhas + (a.quantidadeTrilhas === 1 ? ' trilha' : ' trilhas') + ' · ' + a.quantidadeCargos + ' cargos'"
+          [rota]="areaAtivaId() === a.id"
+          (click)="area.emit(a.id)"
+        ></button>
+      }
+    </div>
+
+    <!-- 3. Trilhas -->
+    <div class="mapa__col" role="group" aria-labelledby="titulo-trilhas">
+      @if (trilhas().length || mensagemTrilhas()) {
+        <p class="mapa__titulo" id="titulo-trilhas">{{ tituloTrilhas() }}</p>
+      }
+      @for (t of trilhas(); track t.id) {
+        @if (t.grupo) {
+          <p class="mapa__grupo">{{ t.grupo }}</p>
+        }
+        <button
+          appNoMapa
+          variante="trilha"
+          [chave]="'t:' + t.id"
+          [titulo]="'Trilha ' + t.nome"
+          [subtitulo]="t.subtitulo"
+          [rota]="trilhaAtivaId() === t.id"
+          (click)="trilha.emit(t.id)"
+        >
+          @if (t.achados) {
+            <span class="tag tag--achou">{{ t.achados }} {{ t.achados === 1 ? 'encontrado' : 'encontrados' }}</span>
+          }
+        </button>
+      } @empty {
+        @if (mensagemTrilhas()) {
+          <p class="mapa__dica">{{ mensagemTrilhas() }}</p>
+        }
+      }
+    </div>
+
+    <!-- 4. Cargos da trilha aberta -->
+    <div class="mapa__col mapa__col--cadeia" role="group" aria-labelledby="titulo-cargos">
+      @if (trilhaAberta(); as t) {
+        <p class="mapa__titulo" id="titulo-cargos">Cargos da trilha {{ t.nome }} · do início ao topo</p>
+        @for (e of t.etapas; track e.cargoId; let i = $index) {
+          <button
+            appNoMapa
+            [chave]="'c:' + e.cargoId"
+            [titulo]="e.cargo"
+            [subtitulo]="'Etapa ' + e.ordem + ' de ' + t.etapas.length"
+            [feito]="indiceSelecionado() >= 0 && i < indiceSelecionado()"
+            [atual]="i === indiceSelecionado()"
+            [rota]="i === indiceSelecionado()"
+            [achado]="cargosAchados().has(e.cargoId)"
+            (click)="cargo.emit(e.cargoId)"
+          >
+            @if (i === indiceSelecionado()) {
+              <span class="tag tag--aqui">Cargo escolhido</span>
+            } @else if (proximoPassoId() === e.cargoId) {
+              <span class="tag tag--proximo">Próximo passo</span>
+            }
+            @if (e.lideranca) {
+              <span class="tag tag--lideranca">Liderança</span>
+            }
+          </button>
+        }
+      }
+    </div>
+
+    <app-carro />
+  </div>
+</div>

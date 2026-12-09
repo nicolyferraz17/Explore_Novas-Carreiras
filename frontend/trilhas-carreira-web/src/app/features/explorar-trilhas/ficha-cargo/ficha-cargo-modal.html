@@ -1,0 +1,60 @@
+<dialog #dialogo class="ficha" aria-labelledby="ficha-titulo" (close)="fechar.emit()" (click)="cliqueNoFundo($event)">
+  @if (cargo(); as c) {
+    <button type="button" class="ficha__fechar" aria-label="Fechar" (click)="dialogo.close()">×</button>
+
+    @if (c.posicao; as p) {
+      <span class="ficha__etapa">Etapa {{ p.etapa }} de {{ p.totalEtapas }} · Trilha {{ p.trilha }}</span>
+    }
+    <div class="ficha__topo">
+      <h2 id="ficha-titulo">{{ c.nome }}</h2>
+      @if (c.lideranca) {
+        <span class="ficha__tag">Liderança</span>
+      }
+    </div>
+    <p class="ficha__sub">{{ c.area }}@if (c.setor) { · Setor {{ c.setor }}}</p>
+
+    <div class="ficha__grade">
+      <ng-container *ngTemplateOutlet="listaTpl; context: { titulo: 'Responsabilidades do cargo', itens: c.responsabilidades }" />
+      <ng-container *ngTemplateOutlet="listaTpl; context: { titulo: 'Requisitos', itens: c.requisitos }" />
+      <ng-container *ngTemplateOutlet="listaTpl; context: { titulo: 'Competências', itens: c.competencias }" />
+      <section class="ficha__secao">
+        <h3>Indicadores de resultado</h3>
+        @if (c.indicadores.length) {
+          <div class="ficha__pilulas">
+            @for (i of c.indicadores; track $index) {
+              <span>{{ i }}</span>
+            }
+          </div>
+        } @else {
+          <p class="ficha__vazio">Ainda não informado na base de cargos.</p>
+        }
+      </section>
+    </div>
+
+    @if (c.posicao; as p) {
+      @if (p.proximoPasso; as prox) {
+        <p class="ficha__proximo">Próximo passo nesta trilha: <strong>{{ prox.nome }}</strong></p>
+      }
+      <div class="ficha__acoes">
+        <button type="button" class="btn" [disabled]="!p.etapaAnterior" (click)="navegar(p.etapaAnterior!.id)">← Etapa anterior</button>
+        <button type="button" class="btn btn--primario" [disabled]="!p.etapaSeguinte" (click)="navegar(p.etapaSeguinte!.id)">Próxima etapa →</button>
+      </div>
+    }
+    <p class="ficha__aviso">As trilhas mostram caminhos possíveis. A mudança de cargo depende de vaga, avaliação e das políticas internas.</p>
+  }
+</dialog>
+
+<ng-template #listaTpl let-titulo="titulo" let-itens="itens">
+  <section class="ficha__secao">
+    <h3>{{ titulo }}</h3>
+    @if (itens.length) {
+      <ul>
+        @for (item of itens; track $index) {
+          <li>{{ item }}</li>
+        }
+      </ul>
+    } @else {
+      <p class="ficha__vazio">Ainda não informado na base de cargos.</p>
+    }
+  </section>
+</ng-template>

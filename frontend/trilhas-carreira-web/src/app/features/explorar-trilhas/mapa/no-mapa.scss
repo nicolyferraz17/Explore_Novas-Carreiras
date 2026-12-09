@@ -1,0 +1,90 @@
+@use 'mixins' as m;
+
+:host {
+  position: relative;
+  margin-left: 24px;
+  min-height: 44px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  background: var(--tc-surface);
+  border: 1px solid var(--tc-border);
+  border-radius: var(--tc-radius);
+  box-shadow: var(--tc-shadow-sm);
+  transition: border-color 0.2s, background-color 0.2s;
+  @include m.foco-visivel;
+
+  &:hover {
+    border-color: var(--tc-primary);
+  }
+}
+
+.no__dot {
+  position: absolute;
+  left: -23px;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin-top: -8px;
+  border-radius: 50%;
+  background: var(--tc-surface);
+  border: 3px solid var(--tc-primary);
+}
+
+.no__titulo {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.no__sub {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--tc-muted);
+}
+
+.no__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 3px;
+
+  &:empty {
+    display: none;
+  }
+}
+
+// Variantes
+:host(.no--raiz) {
+  padding: 12px 14px;
+
+  .no__titulo {
+    font-size: 16px;
+  }
+}
+
+:host(.no--area) .no__titulo,
+:host(.no--trilha) .no__titulo {
+  font-size: 15px;
+}
+
+// Estados
+:host(.is-rota) {
+  border-color: var(--tc-primary);
+  background: var(--tc-primary-soft);
+
+  .no__dot {
+    background: var(--tc-primary);
+  }
+}
+
+:host(.is-feito) .no__dot {
+  background: var(--tc-success);
+  border-color: var(--tc-success);
+}
+
+:host(.is-achado) {
+  box-shadow: 0 0 0 2px var(--tc-found);
+}

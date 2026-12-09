@@ -1,0 +1,125 @@
+@use 'mixins' as m;
+
+// Encapsulamento desligado: tudo fica sob app-mapa-carreira para não vazar.
+app-mapa-carreira {
+  display: block;
+
+  .mapa {
+    @include m.card;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .mapa__tela {
+    position: relative;
+    min-width: 1000px;
+    min-height: 420px;
+    display: grid;
+    grid-template-columns: 140px 205px 225px minmax(260px, 1fr);
+    column-gap: 60px;
+    align-items: center;
+    padding: 28px 28px 30px 40px;
+  }
+
+  .mapa__col {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    &--cadeia {
+      gap: 14px;
+    }
+  }
+
+  .mapa__titulo {
+    margin: 0 0 2px 24px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--tc-muted);
+  }
+
+  .mapa__grupo {
+    margin: 6px 0 -4px 24px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--tc-muted);
+  }
+
+  .mapa__dica {
+    margin: 0 0 0 24px;
+    padding: 14px;
+    border: 1.5px dashed var(--tc-border);
+    border-radius: var(--tc-radius);
+    font-size: 14px;
+    color: var(--tc-muted);
+  }
+
+  // Galhos e estrada (SVG)
+  .mapa__linhas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .mapa__galho {
+    fill: none;
+    stroke: var(--tc-twig);
+    stroke-width: 2.5;
+  }
+
+  .mapa__cadeia {
+    fill: none;
+    stroke: var(--tc-twig);
+    stroke-width: 5;
+    stroke-linecap: round;
+
+    &.is-feito {
+      stroke: var(--tc-success);
+    }
+  }
+
+  .mapa__estrada {
+    fill: none;
+    stroke: var(--tc-road);
+    stroke-width: 9;
+    stroke-linecap: round;
+  }
+
+  .mapa__faixa {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.6;
+    stroke-dasharray: 6 7;
+    opacity: 0.85;
+  }
+
+  // Etiquetas dentro dos nós
+  .tag {
+    @include m.etiqueta;
+
+    &--aqui {
+      background: var(--tc-primary);
+      color: #fff;
+    }
+
+    &--proximo {
+      background: var(--tc-primary-soft);
+      color: var(--tc-primary);
+    }
+
+    &--lideranca {
+      background: var(--tc-leader-soft);
+      color: var(--tc-leader);
+    }
+
+    &--achou {
+      background: var(--tc-found-soft);
+      color: var(--tc-found-ink);
+    }
+  }
+}

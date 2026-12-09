@@ -1,0 +1,38 @@
+// Design tokens da aplicação Trilhas de Carreira.
+// Cores, tipografia e espaçamentos centralizados como CSS custom properties,
+// para facilitar a troca pelo manual de marca do Grupo Autoglass (RNF09).
+
+:root {
+  color-scheme: light dark;
+
+  // Cores base
+  --tc-bg: light-dark(#eef1f6, #0f1420);
+  --tc-surface: light-dark(#ffffff, #171e2d);
+  --tc-ink: light-dark(#141b2b, #e8ecf4);
+  --tc-muted: light-dark(#5d6679, #9aa4b8);
+  --tc-border: light-dark(#dfe3ea, #2a3346);
+
+  // Semântica do mapa (cores com significado fixo)
+  --tc-primary: #1565ff;
+  --tc-primary-soft: light-dark(#e6efff, #1a2a4d);
+  --tc-success: #3fae55;
+  --tc-leader: light-dark(#b4521b, #ff9a5c);
+  --tc-leader-soft: light-dark(#fdeee3, #3a2516);
+  --tc-found: light-dark(#f2c94c, #b8901f);
+  --tc-found-soft: light-dark(#fff4c2, #3d3410);
+  --tc-found-ink: light-dark(#7a5c00, #ffd76a);
+
+  // Estrada e galhos
+  --tc-road: light-dark(#4a5263, #56607a);
+  --tc-twig: light-dark(#c3c9d4, #3a4458);
+
+  // Tipografia, raios e sombras
+  // Fonte provisória do sistema; trocar pela fonte do manual de marca (RNF09).
+  --tc-font: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --tc-radius-sm: 10px;
+  --tc-radius: 12px;
+  --tc-radius-lg: 18px;
+  --tc-shadow-sm: 0 1px 2px rgb(20 27 43 / 6%);
+  --tc-shadow-lg: 0 24px 60px rgb(10 20 40 / 28%);
+  --tc-focus: 0 0 0 3px var(--tc-primary);
+}

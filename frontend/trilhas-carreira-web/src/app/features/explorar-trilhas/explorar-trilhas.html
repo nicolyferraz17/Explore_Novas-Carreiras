@@ -1,0 +1,51 @@
+<main class="pagina">
+  <header class="pagina__topo">
+    <h1>Explorar novas trilhas</h1>
+    <p>Siga os galhos do mapa: escolha uma área, depois uma trilha, e os cargos dela se abrem. Ao chegar num cargo, os detalhes aparecem em uma janela.</p>
+  </header>
+
+  <app-filtro-trilhas
+    [areas]="store.areas()"
+    [filtroAreaId]="store.filtroAreaId()"
+    [termo]="store.termo()"
+    (filtro)="filtrar($event)"
+    (termoMudou)="store.buscar($event)"
+  />
+
+  @if (store.erro(); as erro) {
+    <div class="pagina__erro" role="alert">
+      <span>{{ erro }}</span>
+      <button type="button" (click)="store.carregarAreas()">Tentar de novo</button>
+    </div>
+  }
+
+  @if (store.carregando()) {
+    <p class="pagina__carregando" aria-live="polite">Carregando o mapa…</p>
+  }
+
+  <app-mapa-carreira
+    [areas]="store.areasVisiveis()"
+    [areaAtivaId]="store.areaAtivaId()"
+    [trilhas]="store.nosTrilhas()"
+    [tituloTrilhas]="store.tituloTrilhas()"
+    [mensagemTrilhas]="store.mensagemTrilhas()"
+    [trilhaAtivaId]="store.trilhaAberta()?.id ?? null"
+    [trilhaAberta]="store.trilhaAberta()"
+    [cargoSelecionadoId]="store.cargoSelecionadoId()"
+    [cargosAchados]="store.cargosAchados()"
+    (inicio)="irInicio()"
+    (area)="irArea($event)"
+    (trilha)="irTrilha($event)"
+    (cargo)="irCargo($event)"
+  />
+
+  <ul class="legenda" aria-label="Legenda">
+    <li><i class="legenda__cor legenda__cor--feito"></i>Etapas anteriores ao cargo escolhido</li>
+    <li><i class="legenda__cor legenda__cor--rota"></i>Caminho do carrinho / cargo escolhido</li>
+    <li><i class="legenda__cor legenda__cor--proximo"></i>Próximas etapas</li>
+    <li>Em telas pequenas, arraste o mapa para o lado.</li>
+  </ul>
+  <p class="pagina__nota">As trilhas mostram caminhos possíveis, não promessas. A ordem dos cargos ainda está em validação pelo RH.</p>
+</main>
+
+<app-ficha-cargo-modal [cargo]="store.ficha()" (fechar)="store.ficha.set(null)" (irPara)="irCargo($event)" />

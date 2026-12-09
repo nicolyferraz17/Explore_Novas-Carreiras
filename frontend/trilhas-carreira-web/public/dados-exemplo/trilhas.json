@@ -1,0 +1,1631 @@
+{
+ "_aviso": "Dados de exemplo para desenvolvimento, gerados da carga inicial. Sem salário (RN06).",
+ "areas": [
+  {
+   "id": 1,
+   "nome": "Negócios",
+   "ordem": 2
+  },
+  {
+   "id": 2,
+   "nome": "Lojas e Unidades",
+   "ordem": 1
+  }
+ ],
+ "trilhas": [
+  {
+   "id": 1,
+   "areaId": 1,
+   "area": "Negócios",
+   "nome": "Vendas (Ceven)",
+   "etapas": [
+    {
+     "ordem": 1,
+     "cargoId": 1,
+     "cargo": "Agente de Televendas",
+     "lideranca": false,
+     "proximoPassoCargoId": 2
+    },
+    {
+     "ordem": 2,
+     "cargoId": 2,
+     "cargo": "Consultor Comercial",
+     "lideranca": false,
+     "proximoPassoCargoId": 3
+    },
+    {
+     "ordem": 3,
+     "cargoId": 3,
+     "cargo": "Supervisor de Vendas",
+     "lideranca": true,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 4,
+     "cargoId": 4,
+     "cargo": "Gerente de Vendas",
+     "lideranca": true,
+     "proximoPassoCargoId": 5
+    },
+    {
+     "ordem": 5,
+     "cargoId": 5,
+     "cargo": "Gerente Executivo de Vendas",
+     "lideranca": true,
+     "proximoPassoCargoId": null
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "areaId": 1,
+   "area": "Negócios",
+   "nome": "Atendimento",
+   "etapas": [
+    {
+     "ordem": 1,
+     "cargoId": 6,
+     "cargo": "Agente de Atendimento",
+     "lideranca": false,
+     "proximoPassoCargoId": 7
+    },
+    {
+     "ordem": 2,
+     "cargoId": 7,
+     "cargo": "Líder Equipe Atendimento I",
+     "lideranca": true,
+     "proximoPassoCargoId": 8
+    },
+    {
+     "ordem": 3,
+     "cargoId": 8,
+     "cargo": "Líder Equipe Atendimento II",
+     "lideranca": true,
+     "proximoPassoCargoId": 9
+    },
+    {
+     "ordem": 4,
+     "cargoId": 9,
+     "cargo": "Supervisor de Atendimento I",
+     "lideranca": true,
+     "proximoPassoCargoId": 10
+    },
+    {
+     "ordem": 5,
+     "cargoId": 10,
+     "cargo": "Supervisor de Atendimento II",
+     "lideranca": true,
+     "proximoPassoCargoId": 11
+    },
+    {
+     "ordem": 6,
+     "cargoId": 11,
+     "cargo": "Coordenador de Atendimento",
+     "lideranca": true,
+     "proximoPassoCargoId": null
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "areaId": 1,
+   "area": "Negócios",
+   "nome": "Sinistro",
+   "etapas": [
+    {
+     "ordem": 1,
+     "cargoId": 12,
+     "cargo": "Assistente de Sinistro",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 2,
+     "cargoId": 13,
+     "cargo": "Analista de Sinistro I",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 3,
+     "cargoId": 14,
+     "cargo": "Analista de Sinistro II",
+     "lideranca": false,
+     "proximoPassoCargoId": 15
+    },
+    {
+     "ordem": 4,
+     "cargoId": 15,
+     "cargo": "Analista de Sinistro III",
+     "lideranca": false,
+     "proximoPassoCargoId": 16
+    },
+    {
+     "ordem": 5,
+     "cargoId": 16,
+     "cargo": "Analista de Sinistro IV",
+     "lideranca": false,
+     "proximoPassoCargoId": 17
+    },
+    {
+     "ordem": 6,
+     "cargoId": 17,
+     "cargo": "Líder de Sinistro I",
+     "lideranca": true,
+     "proximoPassoCargoId": 18
+    },
+    {
+     "ordem": 7,
+     "cargoId": 18,
+     "cargo": "Líder de Sinistro II",
+     "lideranca": true,
+     "proximoPassoCargoId": 19
+    },
+    {
+     "ordem": 8,
+     "cargoId": 19,
+     "cargo": "Líder de Sinistro III",
+     "lideranca": true,
+     "proximoPassoCargoId": 20
+    },
+    {
+     "ordem": 9,
+     "cargoId": 20,
+     "cargo": "Líder de Sinistro IV",
+     "lideranca": true,
+     "proximoPassoCargoId": 21
+    },
+    {
+     "ordem": 10,
+     "cargoId": 21,
+     "cargo": "Supervisor de Sinistro",
+     "lideranca": true,
+     "proximoPassoCargoId": null
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "nome": "Estoque",
+   "etapas": [
+    {
+     "ordem": 1,
+     "cargoId": 22,
+     "cargo": "Auxiliar Operador de Estoque",
+     "lideranca": false,
+     "proximoPassoCargoId": 23
+    },
+    {
+     "ordem": 2,
+     "cargoId": 23,
+     "cargo": "Operador de Estoque",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 3,
+     "cargoId": 24,
+     "cargo": "Operador de Estoque II",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 4,
+     "cargoId": 25,
+     "cargo": "Estoquista",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "nome": "Frota",
+   "etapas": [
+    {
+     "ordem": 1,
+     "cargoId": 26,
+     "cargo": "Ajudante de Motorista",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 2,
+     "cargoId": 27,
+     "cargo": "Motorista",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "nome": "Lojas (Salão e Unidades)",
+   "etapas": [
+    {
+     "ordem": 1,
+     "cargoId": 28,
+     "cargo": "Auxiliar Administrativo Unidades",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 2,
+     "cargoId": 29,
+     "cargo": "Assistente Administrativo Unidade",
+     "lideranca": false,
+     "proximoPassoCargoId": 30
+    },
+    {
+     "ordem": 3,
+     "cargoId": 30,
+     "cargo": "Vendedor Técnico",
+     "lideranca": false,
+     "proximoPassoCargoId": 31
+    },
+    {
+     "ordem": 4,
+     "cargoId": 31,
+     "cargo": "Vendedor Técnico II",
+     "lideranca": false,
+     "proximoPassoCargoId": null
+    },
+    {
+     "ordem": 5,
+     "cargoId": 32,
+     "cargo": "Líder de Unidade",
+     "lideranca": true,
+     "proximoPassoCargoId": 33
+    },
+    {
+     "ordem": 6,
+     "cargoId": 33,
+     "cargo": "Gerente de Unidade",
+     "lideranca": true,
+     "proximoPassoCargoId": null
+    }
+   ]
+  }
+ ],
+ "cargos": [
+  {
+   "id": 1,
+   "nome": "Agente de Televendas",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Televendas",
+   "lideranca": false,
+   "responsabilidades": [
+    "Auxiliar na resolução de problemas de clientes e potenciais clientes, seguindo os procedimentos estabelecidos",
+    "Apoiar a gestão em atividades de baixa complexidade, contribuindo para o fluxo de trabalho da equipe e garantindo a execução de tarefas administrativas quando necessário",
+    "Manter registros precisos de todas as interações com clientes, atualizando informações de contato e registrando detalhes relevantes sobre reclamações, solicitações ou feedbacks",
+    "Analisar e avaliar as questões levantadas pelos clientes e fornecer o tratamento adequado, buscando soluções rápidas e satisfatórias para cada situação",
+    "Colaborar com diferentes áreas da empresa para resolver problemas, identificar melhorias e aprimorar processos que impactam diretamente a experiência do cliente",
+    "Trabalhar para alcançar metas individuais e da equipe relacionadas à satisfação do cliente e reforçando o compromisso com a excelência no relacionamento",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino Médio completo",
+    "Boa comunicação verbal e escrita, com domínio da língua portuguesa",
+    "Desejável experiência na área de vendas"
+   ],
+   "competencias": [
+    "Boa comunicação verbal e escrita",
+    "Empatia e escuta ativa",
+    "Foco em resultados e metas",
+    "Proatividade e iniciativa",
+    "Comprometimento com a satisfação do cliente",
+    "Resiliência diante de desafios e objeções"
+   ],
+   "indicadores": [
+    "Faturamento",
+    "Positivação de clientes",
+    "Crescimento da base comprante de clientes"
+   ]
+  },
+  {
+   "id": 2,
+   "nome": "Consultor Comercial",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Relacionamento",
+   "lideranca": false,
+   "responsabilidades": [
+    "Prospectar novos clientes e oportunidades de negócio",
+    "Negociar condições comerciais, como preços e prazos",
+    "Apresentar produtos ou serviços de forma convincente aos clientes",
+    "Acompanhar o cliente durante o processo de compra e pós-venda",
+    "Fidelizar clientes e manter relacionamento contínuo",
+    "Analisar o mercado e a concorrência para identificar oportunidades",
+    "Cumprir metas e indicadores de desempenho estabelecidos",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino Médio Completo",
+    "Desejável Conhecimento em Técnicas de Vendas e Negociação",
+    "Domínio de estratégias de vendas, abordagem e fechamento",
+    "Habilidade em trabalhar com metas comerciais",
+    "Domínio de Pacote Office e Ferramentas Digitais"
+   ],
+   "competencias": [
+    "Atendimento ao Cliente",
+    "Comunicação",
+    "Foco em Resultados",
+    "Resolução de Problemas",
+    "Habilidades de Vendas"
+   ],
+   "indicadores": [
+    "Faturamento",
+    "Prospecção de novos clientes",
+    "Prospecção de Clientes",
+    "Venda",
+    "PósVenda e Suporte",
+    "Positivação"
+   ]
+  },
+  {
+   "id": 3,
+   "nome": "Supervisor de Vendas",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Vendas",
+   "lideranca": true,
+   "responsabilidades": [
+    "Garantir a execução do planejamento comercial diário, semanal e mensal",
+    "Acompanhar indicadores de vendas, produtividade, devoluções e rentabilidade",
+    "Desenvolver e implementar estratégias e campanhas comerciais para incremento de resultados",
+    "Liderar, motivar e desenvolver a equipe de vendas, promovendo feedbacks e treinamentos contínuos",
+    "Realizar reuniões periódicas com a equipe, assegurando alinhamento e engajamento com as metas",
+    "Monitorar o mercado e a concorrência, identificando oportunidades de expansão e ajustes estratégicos",
+    "Gerir rotinas administrativas da equipe, como ponto, férias e relatórios operacionais",
+    "Analisar resultados e propor planos de ação corretivos e preventivos",
+    "Garantir a padronização e eficiência dos processos comerciais e operacionais",
+    "Atuar de forma integrada com outras áreas para assegurar a execução eficaz das estratégias de vendas",
+    "Realizar atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino Superior completo ou em andamento",
+    "Gestão de equipes e liderança",
+    "Conhecimento intermediário em pacote office"
+   ],
+   "competencias": [
+    "Planejamento e execução de estratégias comerciais",
+    "Acompanhamento de indicadores e metas",
+    "Liderança orientada a resultados",
+    "Capacidade analítica e tomada de decisão",
+    "Foco em metas e proatividade",
+    "Visão estratégica para o negócio"
+   ],
+   "indicadores": [
+    "Faturamento total",
+    "Positivação de Clientes",
+    "% de devolução",
+    "Produtividade da equipe",
+    "Conversão de Clientes",
+    "NPS"
+   ]
+  },
+  {
+   "id": 4,
+   "nome": "Gerente de Vendas",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Relacionamento",
+   "lideranca": true,
+   "responsabilidades": [
+    "Definir estratégias e políticas comerciais alinhadas ao planejamento da empresa",
+    "Estabelecer metas de faturamento, rentabilidade e expansão, acompanhando sua execução por todas as equipes de vendas",
+    "Realizar análises de desempenho e mercado para identificar oportunidades e riscos",
+    "Liderar e orientar coordenadores gerais, garantindo coesão e foco nas prioridades estratégicas",
+    "Tomar decisões sobre precificação, margens e condições comerciais, assegurando competitividade e sustentabilidade",
+    "Fomentar o desenvolvimento das lideranças da área e a cultura de alta performance",
+    "Representar a área comercial em comitês, reuniões estratégicas e projetos corporativos",
+    "Realizar atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino Superior em andamento ou finalizado em Administração ou áreas afins",
+    "Experiencia com Gestão de Pessoas e Processos",
+    "Experiência com Área Comercial",
+    "Experiência com ferramentas de Planejamento",
+    "Conhecimento intermediário ou avançado em Excel"
+   ],
+   "competencias": [
+    "Liderança e gestão de pessoas",
+    "Comunicação clara e assertiva",
+    "Visão estratégica e foco em resultados",
+    "Capacidade analítica e tomada de decisão",
+    "Proatividade e resiliência"
+   ],
+   "indicadores": [
+    "Faturamento geral dos segmentos de atuação",
+    "Faturamento por agrupamento de produtos dos segmentos",
+    "MKP",
+    "Indicadores de desempenho por segmentos",
+    "NPS geral do segmento",
+    "Indicadores de devolução",
+    "Indicador de representatividade em vendas web",
+    "CMV e controle de despesas operacionais de vendas",
+    "Indicadores de vendas web autônoma"
+   ]
+  },
+  {
+   "id": 5,
+   "nome": "Gerente Executivo de Vendas",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Ceven",
+   "lideranca": true,
+   "responsabilidades": [
+    "Gerenciar equipes, assegurando a execução de metas e a consistência dos resultados",
+    "Promover o alinhamento estratégico das equipes com os objetivos corporativos",
+    "Definir metas de resultados para a área, garantindo a execução eficaz das estratégias estabelecidas",
+    "Implantar e cultivar a inovação, buscando melhoria contínua nos processos e resultados",
+    "Estabelecer objetivos estratégicos para a área, com foco no crescimento e desenvolvimento sustentável",
+    "Desenvolver e implementar planos de crescimento e sucessão para as lideranças da área",
+    "Garantir a integração dos processos administrativos e comerciais, promovendo sinergia entre as equipes",
+    "Reportar resultados e análises à Vice-Presidência, oferecendo suporte nas decisões estratégicas",
+    "Estabelecer e manter relacionamento com os demais gerentes, Vice-Presidência e Presidência do grupo",
+    "Executar atividades correlatas"
+   ],
+   "requisitos": [
+    "Gerenciar equipes, assegurando a execução de metas e a consistência dos resultados",
+    "Promover o alinhamento estratégico das equipes com os objetivos corporativos",
+    "Definir metas de resultados para a área, garantindo a execução eficaz das estratégias estabelecidas",
+    "Implantar e cultivar a inovação, buscando melhoria contínua nos processos e resultados",
+    "Estabelecer objetivos estratégicos para a área, com foco no crescimento e desenvolvimento sustentável",
+    "Desenvolver e implementar planos de crescimento e sucessão para as lideranças da área",
+    "Garantir a integração dos processos administrativos e comerciais, promovendo sinergia entre as equipes",
+    "Reportar resultados e análises à Vice-Presidência, oferecendo suporte nas decisões estratégicas",
+    "Estabelecer e manter relacionamento com os demais gerentes, Vice-Presidência e Presidência do grupo",
+    "Executar atividades correlatas"
+   ],
+   "competencias": [
+    "Liderança e influência",
+    "Pensamento estratégico",
+    "Comunicação clara e inspiradora",
+    "Foco em resultado e performance",
+    "Planejamento e organização",
+    "Desenvolvimento de pessoas",
+    "Tomada de decisão",
+    "Inovação e melhoria"
+   ],
+   "indicadores": [
+    "Faturamento geral dos segmentos de atuação",
+    "Faturamento por agrupamento de produtos dos segmentos",
+    "MKP",
+    "Indicadores de desempenho por segmentos",
+    "NPS geral do segmento",
+    "Indicadores de devolução",
+    "Indicador de representatividade em vendas web",
+    "CMV e controle de despesas operacionais de vendas",
+    "Indicadores de vendas web autônoma"
+   ]
+  },
+  {
+   "id": 6,
+   "nome": "Agente de Atendimento",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Atendimento",
+   "lideranca": false,
+   "responsabilidades": [
+    "Prestar um atendimento de qualidade, humanizado, atendendo a necessidade do cliente, tanto no primeiro contato para abertura quanto para um posicionamento",
+    "Receber e atender ligações de clientes, oferecendo suporte e informações sobre produtos e serviços da Maxpar",
+    "Interagir com áreas pares visando a solução  atendimento",
+    "Atingir as metas estabelecidas pela empresa em relação aos indicadores de desempenho",
+    "Manter-se atualizado sobre os produtos e serviços das CIAs e processos da empresa",
+    "Registrar todas as interações com os clientes em sistema próprio, garantindo a precisão e a atualização das informações",
+    "Identificar, analisar e solucionar problemas dos clientes de forma eficiente e eficaz, buscando sempre a melhor solução",
+    "Acompanhar resultados diários",
+    "Entre outras atividades pertinentes ao cargo",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Ensino Médio Completo",
+    "Diferencial: Experiência em Call Center e/ou atendimento ao cliente",
+    "Desejável: Disponibilidade de horários",
+    "Conhecimento básico em ferramentas do pacote Office"
+   ],
+   "competencias": [
+    "Comunicação humanizada",
+    "Planejamento",
+    "Foco em Resultados",
+    "Inteligência emocional",
+    "Foco no cliente"
+   ],
+   "indicadores": [
+    "TMA",
+    "Aderência",
+    "Absenteísmo",
+    "Reparo",
+    "Serviço móvel",
+    "NPS",
+    "Resolutividade",
+    "Monitoria",
+    "Transferência pesquisa",
+    "Reclamação",
+    "Web"
+   ]
+  },
+  {
+   "id": 7,
+   "nome": "Líder Equipe Atendimento I",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Atendimento",
+   "lideranca": true,
+   "responsabilidades": [
+    "Monitorar as metas diárias e o desempenho da equipe",
+    "Sugerir ações para engajar o time no alcance dos indicadores operacionais",
+    "Executar a gestão da equipe, incluindo feedbacks, PDI com registro no HCM, controle de ponto e férias",
+    "Acompanhar o fluxo de chamadas, dados do CMS, WFM, QM, Tableau e o cumprimento das pausas e da jornada de trabalho dos agentes",
+    "Contribuir com o aperfeiçoamento de processos e recursos que gerem ganhos em qualidade e produtividade, com base em análise de dados",
+    "Ter pleno domínio dos indicadores da área e apresentar diagnósticos claros sobre eventuais desvios de desempenho",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Desejável Graduação completa em Administração ou áreas afins",
+    "Necessário: Experiência prévia em atendimento ao cliente e/ou liderança de equipes",
+    "Conhecimento básico em ferramentas de CRM e pacote Office",
+    "Habilidade para lidar com métricas de atendimento, como TMA, NPS e SLA"
+   ],
+   "competencias": [
+    "Comunicação assertiva",
+    "Capacidade de resolução de conflitos",
+    "Liderança orientada para resultados",
+    "Organização e planejamento"
+   ],
+   "indicadores": [
+    "TMA",
+    "Aderência",
+    "Absenteísmo",
+    "Reparo",
+    "Serviço móvel",
+    "NPS",
+    "Resolutividade",
+    "Monitoria",
+    "Transferência pesquisa",
+    "Reclamação",
+    "WEB"
+   ]
+  },
+  {
+   "id": 8,
+   "nome": "Líder Equipe Atendimento II",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Atendimento",
+   "lideranca": true,
+   "responsabilidades": [
+    "Atuação principal liderando ilhas exclusivas",
+    "Propor projetos para melhoria dos nossos processos (análise de dados)",
+    "Realizar Gestão da Equipe (Feedback, e PDI com registro no HCM, Gestão do Ponto e Férias)",
+    "Identificar, acompanhar e desenvolver talentos e potenciais",
+    "Aperfeiçoar processos e recursos que visem ganhos de qualidade e produtividade. (análise de dados)",
+    "Ter total domínio sobre os indicadores da área, e entregar um diagnóstico sobre os indicadores não atingidos",
+    "Realizar atividades correlatas, de acordo com orientação do gestor",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Desejável Graduação completa em Administração ou áreas afins",
+    "Necessário: Experiência consolidada em liderança de equipes de atendimento",
+    "Conhecimento avançado em ferramentas de CRM, análise de dados e indicadores de performance",
+    "Habilidade em gestão de projetos e desenvolvimento de pessoas"
+   ],
+   "competencias": [
+    "Visão estratégica e sistêmica",
+    "Alta capacidade de liderança e influência",
+    "Gestão de tempo e definição de prioridades",
+    "Capacidade de análise crítica e tomada de decisão"
+   ],
+   "indicadores": [
+    "TMA",
+    "Aderência",
+    "Absenteísmo",
+    "Reparo",
+    "NPS",
+    "Resolutividade",
+    "Monitoria",
+    "Transferência pesquisa",
+    "Reclamação",
+    "Indicadores referente as ilhas exclusivas, como indicadores de sinistro e/ou whatsapp"
+   ]
+  },
+  {
+   "id": 9,
+   "nome": "Supervisor de Atendimento I",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Atendimento",
+   "lideranca": true,
+   "responsabilidades": [
+    "Assegurar o cumprimento das metas pré-estabelecidas, apoiando os líderes no alcance dos resultados",
+    "Supervisionar a área, acompanhando indicadores e a performance dos times",
+    "Definir metas individuais e coletivas alinhadas aos objetivos da operação",
+    "Conduzir processos de contratação e integração de novos colaboradores",
+    "Direcionar as equipes por meio de orientações claras e feedbacks estruturados",
+    "Identificar e implementar oportunidades de melhoria nos processos operacionais",
+    "Avaliar o desempenho dos times com base nas métricas da área",
+    "Manter a gerência atualizada sobre ocorrências relevantes ou desvios de rota",
+    "Elaborar e apresentar relatórios mensais e anuais de desempenho da equipe",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Desejável Graduação em Administração, Engenharia de produção ou áreas afins",
+    "Experiência em liderança",
+    "Conhecimento prático de Office"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação assertiva",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "TMA",
+    "Absenteísmo",
+    "Jornada de Atendimento ao Cliente",
+    "Aderência",
+    "Monitoria",
+    "Reclamação",
+    "NPS",
+    "Reparo",
+    "Resolutividade"
+   ]
+  },
+  {
+   "id": 10,
+   "nome": "Supervisor de Atendimento II",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Atendimento",
+   "lideranca": true,
+   "responsabilidades": [
+    "Garantir a entrega dos resultados das metas pré estabelecidas, apoiando o time de líderes ao alcance dos resultados",
+    "Realizar a coordenação da área, acompanhando os times e indicadores",
+    "Criar metas para colaboradores e equipes",
+    "Contratar e integrar novos funcionários",
+    "Orientar equipes e dar feedbacks",
+    "Otimizar processos",
+    "Avaliar desempenho dos times com as métricas da área",
+    "Manter a gerência informada sobre qualquer tipo de problema",
+    "Apresentar resultados mensais/anuais e relatórios de desempenho",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Desejável Graduação em Administração, Engenharia de produção ou áreas afins",
+    "Experiência com liderança",
+    "Conhecimento prático de Office"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação assertiva",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "CMS",
+    "TMA",
+    "Absenteísmo",
+    "Jornada de Atendimento ao Cliente",
+    "Aderência",
+    "Monitoria",
+    "Reclamação",
+    "NPS",
+    "Reparo",
+    "Resolutividade"
+   ]
+  },
+  {
+   "id": 11,
+   "nome": "Coordenador de Atendimento",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Atendimento",
+   "lideranca": true,
+   "responsabilidades": [
+    "Coordenar a equipe, promovendo o desenvolvimento dos colaboradores por meio de feedbacks, PDI e avaliações de desempenho",
+    "Engajar o time nas ações estratégicas da operação",
+    "Cumprir as atividades definidas pela gerência conforme rotina estabelecida ¿ Painel de Performance",
+    "Monitorar e incentivar o time no alcance das metas estipuladas",
+    "Responder e-mails e demandas comerciais de forma ágil e clara",
+    "Colaborar com a equipe nas campanhas e ações do departamento",
+    "Oferecer suporte às dúvidas e solicitações dos liderados, sendo referência nos assuntos relacionados à equipe",
+    "Coordenar as atividades da equipe, garantindo prazos, qualidade, produtividade e controle de custos",
+    "Responder aos apontamentos enviados pelas áreas de monitoria, control desk e relacionamento com cliente",
+    "Estabelecer e fortalecer o relacionamento comercial com as seguradoras",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Desejável nível superior completo e pós graduação em áreas correlatas",
+    "Experiência com liderança",
+    "Domínio de negociação"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Tomada de decisão",
+    "Comunicação assertiva",
+    "Foco em Resultado",
+    "Resolutividade"
+   ],
+   "indicadores": [
+    "CMS",
+    "TMA",
+    "Absenteísmo",
+    "Aderência",
+    "Monitoria",
+    "Reclamação",
+    "NPS",
+    "Reparo",
+    "Resolutividade"
+   ]
+  },
+  {
+   "id": 12,
+   "nome": "Assistente de Sinistro",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": false,
+   "responsabilidades": [
+    "Negociar peças de veículos de baixo valor, conforme classificação da área, com a rede credenciada e concessionárias",
+    "Tratar com urgência os atendimentos dos clientes com objetivo de evitar reclamações",
+    "Contribuir com a identificação de problemas da área e apoiar na solução",
+    "Inovar e melhorar os processos",
+    "Fazer contatos telefônicos com segurados e corretores sempre que necessário",
+    "Apoiar as áreas de staff na resolução de problemas nos atendimentos sempre que acionados",
+    "Atuar na regulação dos sinistros para evitar fraudes",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Desejável Ensino superior em andamento",
+    "Excel para interpretação de indicadores e noções de custos/precificação",
+    "Desejável experiência em negociação e atendimento ao cliente"
+   ],
+   "competencias": [
+    "Organização",
+    "Atenção aos detalhes",
+    "Comunicação clara e objetiva",
+    "Agilidade operacional",
+    "Capacidade analítica",
+    "Trabalho em equipe",
+    "Proatividade"
+   ],
+   "indicadores": [
+    "Produtividade"
+   ]
+  },
+  {
+   "id": 13,
+   "nome": "Analista de Sinistro I",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": false,
+   "responsabilidades": [
+    "Auxiliar na negociação das peças de veículos de baixo valor, conforme classificação da área, com a rede credenciada e concessionárias",
+    "Atuar no atendimento inicial ao cliente e apoio na resolução de problemas simples",
+    "Contribuir com a identificação de problemas da área e apoiar na solução",
+    "Sugerir melhorias para os processos da área",
+    "Fazer contatos telefônicos com segurados e corretores sempre que necessário",
+    "Apoiar as áreas de staff na resolução de problemas nos atendimentos sempre que acionados",
+    "Atuar na regulação dos sinistros para evitar fraudes",
+    "Realizar demais atividades correlatas ao cargo"
+   ],
+   "requisitos": [
+    "Formação: Ensino superior em andamento",
+    "Experiência: Vivência em processos de análise, operações de sinistros ou assistência automotiva",
+    "Conhecimento: Excel para interpretação de indicadores e noções de custos/precificação"
+   ],
+   "competencias": [
+    "Comunicação assertiva",
+    "Poder de negociação",
+    "Relacionamento interpessoal",
+    "Organização",
+    "Orientação por metas"
+   ],
+   "indicadores": [
+    "Quantidade de chamados atendidos"
+   ]
+  },
+  {
+   "id": 14,
+   "nome": "Analista de Sinistro II",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": false,
+   "responsabilidades": [
+    "Negociar peças de veículos de médio valor, conforme classificação da área, com a rede credenciada e concessionárias",
+    "Tratar com urgência os atendimentos dos clientes com objetivo de evitar reclamações",
+    "Contribuir com a identificação de problemas da área e apoiar na solução",
+    "Sugerir melhorias para os processos da área",
+    "Fazer contatos telefônicos com segurados e corretores sempre que necessário",
+    "Apoiar as áreas de staff na resolução de problemas nos atendimentos sempre que acionados",
+    "Atuar na regulação dos sinistros para evitar fraudes",
+    "Realizar demais atividades correlatas ao cargo"
+   ],
+   "requisitos": [
+    "Formação: Desejável Graduação completa ou em Administração, Engenharia de produção ou áreas afins",
+    "Diferencial: Experiência em negociação e atendimento ao cliente"
+   ],
+   "competencias": [
+    "Comunicação assertiva",
+    "Poder de negociação",
+    "Relacionamento interpessoal",
+    "Organização",
+    "Orientação por metas"
+   ],
+   "indicadores": [
+    "Custo médio de sinistro",
+    "Contato com o cliente",
+    "% de fornecimento e atacado/sinistro",
+    "Reparo",
+    "NPS",
+    "Resolutividade",
+    "MVR",
+    "Absenteísmo",
+    "Procedência",
+    "Produtividade",
+    "Auditoria"
+   ]
+  },
+  {
+   "id": 15,
+   "nome": "Analista de Sinistro III",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": false,
+   "responsabilidades": [
+    "Negociar peças de veículos de médio/alto valor, conforme classificação da área, com a rede credenciada e concessionárias",
+    "Atuar com máxima urgência e autonomia para evitar impactos no atendimento ao cliente",
+    "Trabalhar proativamente na identificação e solução de problemas complexos da área",
+    "Propor inovações e melhorias operacionais",
+    "Realizar contatos estratégicos com segurados e corretores",
+    "Apoiar as áreas de staff na resolução de problemas nos atendimentos sempre que acionados",
+    "Atuar com autonomia na regulação dos sinistros para evitar fraudes",
+    "Realizar demais atividades correlatas ao cargo"
+   ],
+   "requisitos": [
+    "Formação: Desejável Graduação completa em Administração, Engenharia de produção ou áreas afins",
+    "Alto domínio em negociação e atendimento ao cliente"
+   ],
+   "competencias": [
+    "Comunicação assertiva",
+    "Poder de negociação",
+    "Relacionamento interpessoal",
+    "Organização",
+    "Orientação por metas"
+   ],
+   "indicadores": [
+    "Custo médio de sinistro",
+    "% de fornecimento e atacado/sinistro",
+    "NPS",
+    "Resolutividade",
+    "MVR",
+    "Absenteísmo",
+    "Procedência",
+    "Produtividade",
+    "Auditoria"
+   ]
+  },
+  {
+   "id": 16,
+   "nome": "Analista de Sinistro IV",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": false,
+   "responsabilidades": [
+    "Negociar peças de veículos de médio/alto valor, conforme classificação da área, com a rede credenciada e concessionárias",
+    "Atuar com máxima urgência e autonomia para evitar impactos no atendimento ao cliente",
+    "Trabalhar proativamente na identificação e solução de problemas complexos da área",
+    "Propor inovações e melhorias operacionais",
+    "Manter contato com clientes e corretores em situações estratégicas",
+    "Apoiar as áreas de staff na resolução de problemas nos atendimentos sempre que acionados",
+    "Assegurar a regulação de sinistros com foco em prevenção de fraudes e redução de custos",
+    "Realizar demais atividades correlatas ao cargo"
+   ],
+   "requisitos": [
+    "Formação: Desejável Graduação completa em Administração, Engenharia de produção ou áreas afins",
+    "Alto domínio em negociação e atendimento ao cliente"
+   ],
+   "competencias": [
+    "Comunicação assertiva",
+    "Poder de negociação",
+    "Relacionamento interpessoal",
+    "Organização",
+    "Orientação por metas"
+   ],
+   "indicadores": [
+    "Custo médio de sinistro",
+    "% de fornecimento e atacado/sinistro",
+    "Reparo",
+    "NPS",
+    "Resolutividade",
+    "MVR",
+    "Absenteísmo",
+    "Procedência",
+    "Produtividade",
+    "Auditoria"
+   ]
+  },
+  {
+   "id": 17,
+   "nome": "Líder de Sinistro I",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": true,
+   "responsabilidades": [
+    "Atuar na liderança da equipe, sendo responsável pelo desenvolvimento dos liderados por meio de feedback, PDI e avaliação de desempenho",
+    "Envolver a equipe nas ações estratégicas da operação",
+    "Executar as atividades definidas pela coordenação conforme rotina programada - Painel de Performance",
+    "Acompanhar e estimular a equipe para o cumprimento das metas estipuladas",
+    "Realizar o retorno dos e-mails e contatos comerciais",
+    "Atuar junto a equipe nas campanhas e ações do departamento",
+    "Atuar como principal suporte a dúvidas e solicitações dos liderados e assuntos referente aos mesmos",
+    "Atuar no controle e atividades da equipe, prezando pelo prazo, qualidade, produtividade e custo adequado",
+    "Dar retorno aos apontamentos enviados pelas equipes de monitoria, control desk e relacionamento com cliente",
+    "Outras atividades correlatas",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Superior completo em Administração ou áreas correlatas",
+    "Diferencial: Pós Graduação em áreas correlatas"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "Acuracidade de saldo de estoque"
+   ]
+  },
+  {
+   "id": 18,
+   "nome": "Líder de Sinistro II",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": true,
+   "responsabilidades": [
+    "Atuar na liderança da equipe, sendo responsável pelo desenvolvimento dos liderados por meio de feedback, PDI e avaliação de desempenho",
+    "Envolver a equipe nas ações estratégicas da operação",
+    "Executar as atividades definidas pela gerência conforme rotina programada - Painel de Performance",
+    "Acompanhar e estimular a equipe para o cumprimento das metas estipuladas",
+    "Realizar o retorno dos e-mails e contatos comerciais",
+    "Atuar junto a equipe nas campanhas e ações do departamento",
+    "Atuar como principal suporte a dúvidas e solicitações dos liderados e assuntos referente aos mesmos",
+    "Atuar no controle e atividades da equipe, prezando pelo prazo, qualidade, produtividade e custo adequado",
+    "Dar retorno aos apontamentos enviados pelas equipes de monitoria, control desk e relacionamento com cliente",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Superior completo em Administração ou áreas correlatas",
+    "Diferencial: Pós Graduação em áreas correlatas"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "Acuracidade de saldo de estoque"
+   ]
+  },
+  {
+   "id": 19,
+   "nome": "Líder de Sinistro III",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": true,
+   "responsabilidades": [
+    "Atuar na liderança da equipe, sendo responsável pelo desenvolvimento dos liderados por meio de feedback, PDI e avaliação de desempenho",
+    "Envolver a equipe nas ações estratégicas da operação",
+    "Executar as atividades definidas pela gerência conforme rotina programada - Painel de Performance",
+    "Acompanhar e estimular a equipe para o cumprimento das metas estipuladas",
+    "Realizar o retorno dos e-mails e contatos comerciais",
+    "Atuar junto a equipe nas campanhas e ações do departamento",
+    "Atuar como principal suporte a dúvidas e solicitações dos liderados e assuntos referente aos mesmos",
+    "Atuar no controle e atividades da equipe, prezando pelo prazo, qualidade, produtividade e custo adequado",
+    "Dar retorno aos apontamentos enviados pelas equipes de monitoria, control desk e relacionamento com cliente",
+    "Outras atividades correlatas",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Superior completo em Administração ou áreas correlatas",
+    "Diferencial: Pós Graduação em áreas correlatas"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "Acuracidade de saldo de estoque"
+   ]
+  },
+  {
+   "id": 20,
+   "nome": "Líder de Sinistro IV",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": true,
+   "responsabilidades": [
+    "Atuar na liderança da equipe, sendo responsável pelo desenvolvimento dos liderados por meio de feedback, PDI e avaliação de desempenho",
+    "Envolver a equipe nas ações estratégicas da operação",
+    "Executar as atividades definidas pela gerência conforme rotina programada - Painel de Performance",
+    "Acompanhar e estimular a equipe para o cumprimento das metas estipuladas",
+    "Realizar o retorno dos e-mails e contatos comerciais",
+    "Atuar junto a equipe nas campanhas e ações do departamento",
+    "Atuar como principal suporte a dúvidas e solicitações dos liderados e assuntos referente aos mesmos",
+    "Atuar no controle e atividades da equipe, prezando pelo prazo, qualidade, produtividade e custo adequado",
+    "Dar retorno aos apontamentos enviados pelas equipes de monitoria, control desk e relacionamento com cliente",
+    "Criar e manter relacionamento comercial com as seguradoras",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Superior completo em Administração ou áreas correlatas",
+    "Diferencial: Pós Graduação em áreas correlatas"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "Acuracidade de saldo de estoque"
+   ]
+  },
+  {
+   "id": 21,
+   "nome": "Supervisor de Sinistro",
+   "areaId": 1,
+   "area": "Negócios",
+   "setor": "Sinistro",
+   "lideranca": true,
+   "responsabilidades": [
+    "Supervisionar o time de Líderes, gerando desenvolvimento e crescimento por meio de feedback, PDI e avaliação de desempenho, a fim de garantir o atingimento das metas estabelecidas",
+    "Envolver o time nas ações estratégicas da operação",
+    "Executar as atividades definidas pela gerência conforme rotina programada - Painel de Performance",
+    "Acompanhar e estimular a equipe para o cumprimento das metas estipuladas",
+    "Realizar o retorno dos e-mails e contatos comerciais",
+    "Atuar junto às equipes nas campanhas e ações do departamento",
+    "Atuar como principal suporte a dúvidas e solicitações dos liderados e assuntos referente aos mesmos",
+    "Atuar no controle e atividades das equipes, prezando pelo prazo, qualidade, produtividade e custo adequado",
+    "Criar e manter relacionamento comercial com as seguradoras/clientes",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Formação: Superior completo em Administração ou áreas correlatas",
+    "Diferencial: Pós Graduação em áreas correlatas"
+   ],
+   "competencias": [
+    "Liderança",
+    "Negociação",
+    "Relacionamento Interpessoal",
+    "Comunicação",
+    "Foco em Resultado"
+   ],
+   "indicadores": [
+    "Entregar soluções eficientes em contato com o cliente",
+    "Negociação de ordens de serviços com a rede de prestadores",
+    "Gerir todos os sinistros",
+    "Monitorar followup dos atendimentos",
+    "Criar e sustentar relacionamento com a CIA de Seguros",
+    "Superar as metas de Produtividade e NPS"
+   ]
+  },
+  {
+   "id": 22,
+   "nome": "Auxiliar Operador de Estoque",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Auxiliar na conferência e recebimento de mercadorias",
+    "Armazenar produtos em local adequado e identificado",
+    "Separar e preparar materiais para expedição",
+    "Controlar validade, integridade e condições dos produtos",
+    "Apoiar inventários e controles de movimentação",
+    "Manter o estoque limpo, organizado e conforme padrões da empresa",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Auxiliar na conferência e recebimento de mercadorias",
+    "Armazenar produtos em local adequado e identificado",
+    "Separar e preparar materiais para expedição",
+    "Controlar validade, integridade e condições dos produtos",
+    "Apoiar inventários e controles de movimentação",
+    "Manter o estoque limpo, organizado e conforme padrões da empresa",
+    "Executar outras atividades correlatas"
+   ],
+   "competencias": [
+    "Organização e disciplina",
+    "Atenção aos detalhes",
+    "Agilidade e comprometimento",
+    "Trabalho em equipe",
+    "Proatividade e responsabilidade"
+   ],
+   "indicadores": [
+    "Acuracidade do estoque (%)",
+    "Tempo médio de separação e expedição",
+    "Cumprimento de prazos de atendimento interno",
+    "Conformidade nas auditorias e inventários",
+    "Organização e conservação da área de trabalho"
+   ]
+  },
+  {
+   "id": 23,
+   "nome": "Operador de Estoque",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Auxilia na conferencia das notas fiscais, pedidos de compra e quantidades recebidas",
+    "Garantir que os materiais recebidos estejam dentro do padrão de qualidade",
+    "Atuar na operação da empilhadeira quando não houver operador disponível",
+    "Acondicionar corretamente os itens no estoque, respeitando critérios de segurança e conservação",
+    "Manter os produtos identificados e organizados para fácil acesso",
+    "Realizar movimentações internas de endereços",
+    "Atender requisições internas (produção, manutenção, obra, etc.)",
+    "Separar, embalar e preparar materiais para expedição",
+    "Apoiar na conferência e carregamento de mercadorias",
+    "Manter o estoque limpo, organizado e seguro",
+    "Cumprir normas de segurança, saúde e meio ambiente",
+    "Evitar perdas, extravios e desperdícios",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Receber, conferir e registrar materiais",
+    "Analisar divergências de estoque e propor correções",
+    "Monitorar processos de armazenagem e distribuição",
+    "Apoiar a execução de inventários e relatórios de acompanhamento",
+    "Colaborar na implementação de melhorias em processos logísticos",
+    "Garantir a integridade física e organizacional dos materiais",
+    "Cumprir os procedimentos internos de segurança e qualidade",
+    "Executar outras atividades correlatas"
+   ],
+   "competencias": [
+    "Organização e disciplina operacional",
+    "Atenção aos detalhes e foco em qualidade",
+    "Capacidade analítica e raciocínio lógico",
+    "Proatividade e comprometimento",
+    "Trabalho em equipe e comunicação clara",
+    "Responsabilidade e zelo pelo patrimônio da empresa"
+   ],
+   "indicadores": [
+    "Auditoria de qualidade",
+    "Auditoria Patrimonial",
+    "Auditoria de estoque",
+    "Tempo de atendimento"
+   ]
+  },
+  {
+   "id": 24,
+   "nome": "Operador de Estoque II",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Receber, conferir e registrar materiais com alto nível de detalhamento",
+    "Analisar divergências de estoque e propor correções",
+    "Monitorar processos de armazenagem e distribuição",
+    "Apoiar a execução de inventários e relatórios de acompanhamento",
+    "Colaborar na implementação de melhorias em processos logísticos",
+    "Garantir a integridade física e organizacional dos materiais",
+    "Cumprir os procedimentos internos de segurança e qualidade",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Receber, conferir e registrar materiais",
+    "Analisar divergências de estoque e propor correções",
+    "Monitorar processos de armazenagem e distribuição",
+    "Apoiar a execução de inventários e relatórios de acompanhamento",
+    "Colaborar na implementação de melhorias em processos logísticos",
+    "Garantir a integridade física e organizacional dos materiais",
+    "Cumprir os procedimentos internos de segurança e qualidade",
+    "Executar outras atividades correlatas"
+   ],
+   "competencias": [
+    "Organização e disciplina operacional",
+    "Atenção aos detalhes e foco em qualidade",
+    "Capacidade analítica e raciocínio lógico",
+    "Proatividade e comprometimento",
+    "Trabalho em equipe e comunicação clara",
+    "Responsabilidade e zelo pelo patrimônio da empresa"
+   ],
+   "indicadores": [
+    "Acuracidade de estoque (%)",
+    "Número de divergências identificadas e tratadas",
+    "Cumprimento de prazos em inventários e conferências",
+    "Organização e conformidade do estoque (auditorias)",
+    "Redução de perdas, avarias e retrabalhos",
+    "Nível de atendimento logístico às demandas das unidades"
+   ]
+  },
+  {
+   "id": 25,
+   "nome": "Estoquista",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Receber, conferir e armazenar materiais (chapas, perfis, tubos, consumíveis e componentes)"
+   ],
+   "requisitos": [
+    "Ensino médio completo, sendo desejável curso técnico ou graduação em Logística ou áreas afins",
+    "Experiência de 6 meses a 1 ano na área de estoque ou almoxarifado",
+    "Experiência na utilização de sistema WMS",
+    "Noções de informática",
+    "Desejável conhecimento básico em peças automotivas",
+    "Desejável curso de operação de empilhadeira",
+    "Desejável experiência em liderança de equipes"
+   ],
+   "competencias": [
+    "Atenção a detalhes",
+    "Organização",
+    "Responsabilidade e disciplina",
+    "Trabalho em equipe",
+    "Proatividade",
+    "Agilidade e senso de prioridade",
+    "Comunicação clara",
+    "Visão sistêmica",
+    "Pensamento lean"
+   ],
+   "indicadores": [
+    "Conformidade em auditoria de estoque"
+   ]
+  },
+  {
+   "id": 26,
+   "nome": "Ajudante de Motorista",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Auxiliar no carregamento e descarregamento",
+    "Conferir produtos ou documentos",
+    "Acompanhar o motorista durante o trajeto",
+    "Manter o veículo organizado",
+    "Reportar ocorrências",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino fundamental completo",
+    "Desejável experiência em transporte ou logística"
+   ],
+   "competencias": [
+    "Agilidade",
+    "Organização",
+    "Responsabilidade",
+    "Trabalho em equipe",
+    "Atenção aos detalhes"
+   ],
+   "indicadores": [
+    "% de entregas realizadas sem avarias ou divergências",
+    "Cumprimento de prazos de entrega",
+    "Organização e conservação do veículo",
+    "Número de ocorrências ou retrabalhos por falha operacional"
+   ]
+  },
+  {
+   "id": 27,
+   "nome": "Motorista",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Dirigir veículos leves ou médios de forma segura e responsável",
+    "Conferir carga e documentação antes de cada deslocamento",
+    "Planejar rotas eficientes de acordo com o itinerário definido",
+    "Manter o veículo limpo e em boas condições de uso",
+    "Cumprir as normas de trânsito e os padrões da empresa",
+    "Apoiar a operação logística quando solicitado",
+    "Reportar à liderança qualquer anormalidade ou necessidade de manutenção",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino fundamental completo",
+    "Carteira Nacional de Habilitação categoria B ou superior",
+    "Desejável experiência prévia em transporte de cargas",
+    "Conhecimento básico em manutenção preventiva de veículos",
+    "Prática em rotas urbanas e interestaduais"
+   ],
+   "competencias": [
+    "Pontualidade e comprometimento",
+    "Responsabilidade e zelo com o patrimônio da empresa",
+    "Atenção e foco em segurança",
+    "Organização e planejamento",
+    "Trabalho em equipe e comunicação clara"
+   ],
+   "indicadores": [
+    "Cumprimento do cronograma de entregas (%)",
+    "Índice de entregas sem avarias ou devoluções (%)",
+    "Controle de consumo de combustível e manutenção preventiva",
+    "Pontualidade nas coletas e entregas",
+    "Satisfação dos clientes internos e externos",
+    "Cumprimento das normas de segurança e direção defensiva"
+   ]
+  },
+  {
+   "id": 28,
+   "nome": "Auxiliar Administrativo Unidades",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": "Administrativo",
+   "lideranca": false,
+   "responsabilidades": [
+    "Apoiar as atividades do caixa da unidade, sob orientação da equipe responsável",
+    "Prestar suporte ao estoquista nas rotinas de organização e controle de materiais",
+    "Apoiar o atendimento ao cliente, conforme direcionamento da equipe responsável",
+    "Colaborar com a equipe de vendas no suporte às atividades operacionais",
+    "Atender chamadas telefônicas e encaminhar as demandas conforme instruções",
+    "Auxiliar na conferência de notas fiscais recebidas, seguindo orientações da liderança",
+    "Apoiar o controle e a organização das ordens de serviço",
+    "Realizar o registro fotográfico dos veículos no início do atendimento, conforme procedimento estabelecido",
+    "Apoiar o processo de liberação de veículos ao final do atendimento",
+    "Auxiliar na conferência do número de chassi dos veículos, sob supervisão",
+    "Contribuir com o controle de ponto dos colaboradores, mediante solicitação",
+    "Auxiliar nas demais atividades administrativas correlatas à função",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino médio completo",
+    "Conhecimento básico no Pacote Offiice"
+   ],
+   "competencias": [
+    "Organização",
+    "Adaptabilidade",
+    "Perfil colaborativo",
+    "Comunicação assertiva",
+    "Proatividade"
+   ],
+   "indicadores": [
+    "NPS da Unidade",
+    "Auditoria da Unidade",
+    "Kaizen registrado da Unidade",
+    "Reconhecimento em reuniões"
+   ]
+  },
+  {
+   "id": 29,
+   "nome": "Assistente Administrativo Unidade",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": "Administrativo",
+   "lideranca": false,
+   "responsabilidades": [
+    "Controlar o fluxo de caixa da unidade e realizar o fechamento diário",
+    "Emitir notas fiscais e comprovantes de recebimento",
+    "Organizar e arquivar documentos financeiros e administrativos",
+    "Acompanhar despesas e solicitar reembolsos conforme políticas",
+    "Apoiar o gerente da unidade em demandas administrativas",
+    "Assegurar o cumprimento das normas internas e prazos corporativos",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Controlar o fluxo de caixa da unidade e realizar o fechamento diário",
+    "Emitir notas fiscais e comprovantes de recebimento",
+    "Organizar e arquivar documentos financeiros e administrativos",
+    "Acompanhar despesas e solicitar reembolsos conforme políticas",
+    "Apoiar o gerente da unidade em demandas administrativas",
+    "Assegurar o cumprimento das normas internas e prazos corporativos",
+    "Executar outras atividades correlatas"
+   ],
+   "competencias": [
+    "Organização e responsabilidade",
+    "Atenção a detalhes e controle numérico",
+    "Agilidade e foco em resultado",
+    "Comunicação clara e postura profissional",
+    "Ética e zelo pelo patrimônio da empresa"
+   ],
+   "indicadores": [
+    "Garantir a eficácia na abertura de chamado de notas fiscais"
+   ]
+  },
+  {
+   "id": 30,
+   "nome": "Vendedor Técnico",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Realizar avaliações técnicas detalhadas dos veículos, identificando as necessidades de substituição de vidros e peças",
+    "Preparar e planejar a instalação de forma eficiente, assegurando que todos os materiais e ferramentas necessários estejam disponíveis",
+    "Executar a instalação de vidros e peças com precisão e atenção aos detalhes, seguindo os padrões de qualidade e segurança",
+    "Garantir a conformidade com as especificações do fabricante e os requisitos técnicos durante o processo de instalação",
+    "Resolver de forma rápida e eficaz quaisquer problemas técnicos que surgirem durante a instalação, assegurando a satisfação do cliente",
+    "Acompanhar e coletar feedback dos clientes após a instalação, buscando continuamente melhorar a qualidade dos serviços prestados",
+    "Proporcionar atendimento ao cliente de excelência, compreendendo e atendendo às suas necessidades específicas",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino médio completo",
+    "CNH B",
+    "Não é necessário experiência, fornecemos treinamento e capacitação. Valorizamos se você tiver:",
+    "Experiência de trabalho como vendedor ou cargo similar",
+    "Histórico de conquistas de cotas de vendas",
+    "Excelente habilidade de comunicação, capaz de construir relações de confiança"
+   ],
+   "competencias": [
+    "Atendimento ao Cliente",
+    "Comunicação",
+    "Planejamento e Organização",
+    "Foco em Resultados",
+    "Resolução de Problemas Técnicos",
+    "Conhecimento Técnico em Instalação de Vidros e Peças Automotivas",
+    "Atenção aos Detalhes",
+    "Habilidade em Trabalhar com Ferramentas e Equipamentos Específicos",
+    "Flexibilidade e Adaptabilidade"
+   ],
+   "indicadores": [
+    "Atendimento ao Cliente",
+    "Avaliação Técnica dos Veículos",
+    "Preparação e Planejamento da Instalação",
+    "Instalação de Vidros e Peças",
+    "Garantia de Qualidade e Conformidade",
+    "Resolução de Problemas Técnicos",
+    "Acompanhamento e Feedback do Cliente",
+    "Produtividade",
+    "Qualidade",
+    "Faturamento"
+   ]
+  },
+  {
+   "id": 31,
+   "nome": "Vendedor Técnico II",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": null,
+   "lideranca": false,
+   "responsabilidades": [
+    "Realizar avaliações técnicas detalhadas dos veículos, identificando as necessidades de substituição de vidros e peças",
+    "Preparar e planejar a instalação de forma eficiente, assegurando que todos os materiais e ferramentas necessários estejam disponíveis",
+    "Executar a instalação de vidros e peças com precisão e atenção aos detalhes, seguindo os padrões de qualidade e segurança",
+    "Garantir a conformidade com as especificações do fabricante e os requisitos técnicos durante o processo de instalação",
+    "Resolver de forma rápida e eficaz quaisquer problemas técnicos que surgirem durante a instalação, assegurando a satisfação do cliente",
+    "Acompanhar e coletar feedback dos clientes após a instalação, buscando continuamente melhorar a qualidade dos serviços prestados",
+    "Proporcionar atendimento ao cliente de excelência, compreendendo e atendendo às suas necessidades específicas",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino médio completo",
+    "CNH B",
+    "Não é necessário experiência, fornecemos treinamento e capacitação. Valorizamos se você tiver:",
+    "Experiência de trabalho como vendedor ou cargo similar",
+    "Histórico de conquistas de cotas de vendas",
+    "Excelente habilidade de comunicação, capaz de construir relações de confiança"
+   ],
+   "competencias": [
+    "Atendimento ao Cliente",
+    "Comunicação",
+    "Planejamento e Organização",
+    "Foco em Resultados",
+    "Resolução de Problemas Técnicos",
+    "Conhecimento Técnico em Instalação de Vidros e Peças Automotivas",
+    "Atenção aos Detalhes",
+    "Habilidade em Trabalhar com Ferramentas e Equipamentos Específicos",
+    "Flexibilidade e Adaptabilidade"
+   ],
+   "indicadores": [
+    "Assegurar a Qualidade",
+    "Bater metas",
+    "Garantir Satisfação do cliente",
+    "Produtividade",
+    "Qualidade",
+    "Faturamento",
+    "Resolução de Problemas Técnicos"
+   ]
+  },
+  {
+   "id": 32,
+   "nome": "Líder de Unidade",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": "Lider de Equipe",
+   "lideranca": true,
+   "responsabilidades": [
+    "Liderar e acompanhar o desempenho da equipe operacional",
+    "Controlar indicadores de produtividade e qualidade",
+    "Assegurar o cumprimento das normas, padrões e procedimentos Autoglass",
+    "Promover treinamentos e orientações diárias à equipe",
+    "Apoiar o gerente na execução de metas e planos de ação",
+    "Garantir a organização e disciplina operacional da unidade",
+    "Ser o ponto focal da equipe nas rotinas do dia a dia",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Ensino superior em andamento ou completo em Administração, Gestão ou áreas correlatas",
+    "Desejável experiência prévia em liderança de equipes",
+    "Conhecimento básico em indicadores operacionais e processos administrativos",
+    "Familiaridade com ferramentas de acompanhamento (Excel, Flow, Planner, etc.)"
+   ],
+   "competencias": [
+    "Liderança e influência positiva",
+    "Planejamento e organização",
+    "Comunicação eficaz",
+    "Capacidade analítica",
+    "Foco em resultados",
+    "Resiliência e controle emocional",
+    "Espírito de equipe"
+   ],
+   "indicadores": [
+    "Acuracidade de saldo de estoque"
+   ]
+  },
+  {
+   "id": 33,
+   "nome": "Gerente de Unidade",
+   "areaId": 2,
+   "area": "Lojas e Unidades",
+   "setor": "Lider de Equipe",
+   "lideranca": true,
+   "responsabilidades": [
+    "Gerir a equipe da unidade, promovendo engajamento e desenvolvimento",
+    "Planejar e monitorar processos operacionais e administrativos",
+    "Acompanhar e garantir o cumprimento de metas de faturamento e rentabilidade",
+    "Assegurar o cumprimento das políticas e normas da empresa",
+    "Monitorar indicadores de performance e aplicar planos de ação",
+    "Garantir a qualidade dos serviços prestados e a satisfação do cliente",
+    "Apoiar a supervisão na execução de campanhas e estratégias corporativas",
+    "Representar a cultura e os valores Autoglass dentro da unidade",
+    "Executar outras atividades correlatas"
+   ],
+   "requisitos": [
+    "Graduação em Administração, Gestão ou áreas correlatas",
+    "Experiência comprovada como líder de unidade ou evidência prévia em gestão no grupo Autoglass",
+    "Conhecimento em indicadores financeiros e operacionais",
+    "Domínio de Excel e ferramentas de acompanhamento corporativo",
+    "Habilidade em liderança e tomada de decisão"
+   ],
+   "competencias": [
+    "Liderança e desenvolvimento de pessoas",
+    "Planejamento e execução",
+    "Comunicação clara e assertiva",
+    "Tomada de decisão baseada em dados",
+    "Organização e foco em resultados",
+    "Capacidade de análise e resolução de problemas",
+    "Postura ética e representatividade institucional"
+   ],
+   "indicadores": [
+    "Resultado financeiro da unidade (receita, margem e despesas)",
+    "Índice de Satisfação do Cliente (NPS / Reclame Aqui)",
+    "Pontuação no Ranking de Unidades",
+    "Auditorias de Qualidade (presenciais e remotas)",
+    "Aderência operacional e cumprimento de metas",
+    "Gestão de horas extras e produtividade da equipe",
+    "Taxa de reparo e performance técnica"
+   ]
+  }
+ ]
+}

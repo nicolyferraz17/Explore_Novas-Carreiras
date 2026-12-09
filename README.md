@@ -49,36 +49,7 @@ psql -U postgres -c "CREATE DATABASE trilhas_carreira;"
 psql -U postgres -d trilhas_carreira -f database/01_schema.sql   # schema trilhas, tabelas e extensão unaccent
 psql -U postgres -d trilhas_carreira -f database/02_seed.sql     # 3 áreas, 6 trilhas e 33 cargos
 ```
-- Os dois scripts podem rodar de novo sem duplicar dados.
 - Tabelas e colunas em snake_case (padrão PostgreSQL): `trilhas.area`, `trilhas.cargo`, `trilhas.trilha`, `trilhas.trilha_etapa`.
-- A busca sem acento usa a extensão `unaccent`. O script a cria; se o usuário não puder criar extensões, peça ao DBA.
-- Para a API, crie um usuário só de leitura (exemplo):
-  ```sql
-  CREATE ROLE trilhas_app LOGIN PASSWORD '...';
-  GRANT USAGE ON SCHEMA trilhas TO trilhas_app;
-  GRANT SELECT ON ALL TABLES IN SCHEMA trilhas TO trilhas_app;
-  ```
-
-### 2. Backend (.NET 10)
-```bash
-cd backend
-dotnet restore
-dotnet test                                   # testes de regra de negócio
-dotnet run --project src/TrilhasCarreira.Api  # https://localhost:7180
-```
-- Connection string: `ConnectionStrings:TrilhasCarreira` em `appsettings.json` (`Host=...;Database=trilhas_carreira;Username=...;Password=...`). A senha não vai para o repositório: em desenvolvimento use `dotnet user-secrets`; em servidor, a variável de ambiente `ConnectionStrings__TrilhasCarreira`.
-- Documento OpenAPI (só em desenvolvimento): `https://localhost:7180/openapi/v1.json`.
-- Para testar as rotas, use o arquivo `TrilhasCarreira.Api.http` (Visual Studio ou VS Code).
-
-### 3. Frontend (Angular)
-```bash
-cd frontend/trilhas-carreira-web
-npm install
-npm start        # http://localhost:4200
-```
-- **Sem backend:** por padrão a tela usa os **dados de exemplo** (`public/dados-exemplo/trilhas.json`), então dá para testar só com o frontend.
-- **Com backend:** em `src/environments/environment.development.ts`, troque `usarDadosDeExemplo` para `false`. O `npm start` repassa `/api` para `https://localhost:7180` (`proxy.conf.json`).
-- Build de produção: `npm run build`. Testes: `npm test`.
 
 ## API REST
 
